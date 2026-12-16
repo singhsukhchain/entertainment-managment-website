@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Eventify - Responsive Event Management Website</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:wght@600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assignment.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#top">Eventify</a>
+      <nav>
+        <a href="#events">Events</a>
+        <a href="#features">Features</a>
+        <a href="#how">How it works</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+        <a class="nav-button" href="#contact">Get started</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h1>Run your event. Not a spreadsheet.</h1>
+          <p>Eventify helps you publish events, collect registrations, manage guests and keep your schedule in one clear place.</p>
+          <div class="hero-buttons">
+            <a class="button" href="#contact">Create your first event</a>
+            <a class="button button-outline" href="#events">Browse events</a>
+          </div>
+        </div>
+
+        <div class="hero-card">
+          <p class="tag">Next up</p>
+          <h3>Campus Tech Fest</h3>
+          <p>Sat, 20 Dec 2026 &bull; 10:00 AM</p>
+          <p>Main Auditorium, Rajpura</p>
+          <div class="progress"><div class="progress-fill"></div></div>
+          <p class="small">212 of 300 seats booked</p>
+          <a class="button button-small" href="#contact">Reserve a seat</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats -->
+    <section class="stats">
+      <div class="container stats-grid">
+        <div><strong>1,200+</strong><span>Events hosted</span></div>
+        <div><strong>85,000</strong><span>Guests registered</span></div>
+        <div><strong>350</strong><span>Organizers</span></div>
+        <div><strong>4.8/5</strong><span>Average rating</span></div>
+      </div>
+    </section>
+
+    <!-- Events -->
+    <section id="events" class="section">
+      <div class="container">
+        <h2>Upcoming events</h2>
+        <p class="section-intro">Pick an event and register in under a minute.</p>
+
+        <div class="grid grid-3">
+          <article class="event">
+            <div class="date"><span>20</span>DEC</div>
+            <div class="event-body">
+              <p class="tag">Technology</p>
+              <h3>Campus Tech Fest</h3>
+              <p>Talks, demos and a 24-hour hackathon for student developers.</p>
+              <p class="meta">Main Auditorium &bull; Free</p>
+              <a class="link" href="#contact">Register</a>
+            </div>
+          </article>
+
+          <article class="event">
+            <div class="date"><span>27</span>DEC</div>
+            <div class="event-body">
+              <p class="tag tag-pink">Music</p>
+              <h3>Winter Music Night</h3>
+              <p>An evening of live performances from local bands and solo artists.</p>
+              <p class="meta">Open Air Stage &bull; &#8377;299</p>
+              <a class="link" href="#contact">Register</a>
+            </div>
+          </article>
+
+          <article class="event">
+            <div class="date"><span>05</span>JAN</div>
+            <div class="event-body">
+              <p class="tag tag-green">Business</p>
+              <h3>Startup Weekend</h3>
+              <p>Form a team, build a pitch and present to a panel of founders.</p>
+              <p class="meta">Innovation Hub &bull; &#8377;499</p>
+              <a class="link" href="#contact">Register</a>
+            </div>
+          </article>
+
+          <article class="event">
+            <div class="date"><span>12</span>JAN</div>
+            <div class="event-body">
+              <p class="tag tag-pink">Culture</p>
+              <h3>Lohri Cultural Evening</h3>
+              <p>Folk dance, food stalls and a community bonfire.</p>
+              <p class="meta">Town Park &bull; Free</p>
+              <a class="link" href="#contact">Register</a>
+            </div>
+          </article>
+
+          <article class="event">
+            <div class="date"><span>18</span>JAN</div>
+            <div class="event-body">
+              <p class="tag tag-green">Workshop</p>
+              <h3>Photography Walk</h3>
+              <p>A guided morning walk with tips on light, framing and editing.</p>
+              <p class="meta">City Centre &bull; &#8377;199</p>
+              <a class="link" href="#contact">Register</a>
+            </div>
+          </article>
+
+          <article class="event">
+            <div class="date"><span>25</span>JAN</div>
+            <div class="event-body">
+              <p class="tag">Technology</p>
+              <h3>AI for Beginners</h3>
+              <p>A hands-on session that explains AI tools with simple examples.</p>
+              <p class="meta">Online &bull; Free</p>
+              <a class="link" href="#contact">Register</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section id="features" class="section section-tint">
+      <div class="container">
+        <h2>Everything you need to host</h2>
+        <p class="section-intro">From the first announcement to the last thank-you email.</p>
+
+        <div class="grid grid-3">
+          <div class="feature">
+            <div class="icon">&#128197;</div>
+            <h3>Easy scheduling</h3>
+            <p>Set dates, venues and sessions, and avoid clashes automatically.</p>
+          </div>
+          <div class="feature">
+            <div class="icon">&#127903;</div>
+            <h3>Online registration</h3>
+            <p>Share one link. Guests sign up and get a confirmation instantly.</p>
+          </div>
+          <div class="feature">
+            <div class="icon">&#128101;</div>
+            <h3>Guest management</h3>
+            <p>See who registered, who checked in and who still needs a reminder.</p>
+          </div>
+          <div class="feature">
+            <div class="icon">&#128276;</div>
+            <h3>Reminders</h3>
+            <p>Send updates and reminders so more people actually show up.</p>
+          </div>
+          <div class="feature">
+            <div class="icon">&#128202;</div>
+            <h3>Simple reports</h3>
+            <p>Track attendance and sign-ups with clear, easy summaries.</p>
+          </div>
+          <div class="feature">
+            <div class="icon">&#128241;</div>
+            <h3>Works on every screen</h3>
+            <p>Your event page looks good on phones, tablets and laptops.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How it works -->
+    <section id="how" class="section">
+      <div class="container">
+        <h2>How it works</h2>
+        <p class="section-intro">Three steps from idea to full house.</p>
+
+        <div class="grid grid-3">
+          <div class="step">
+            <span class="step-number">1</span>
+            <h3>Create</h3>
+            <p>Add your event details, schedule and ticket options.</p>
+          </div>
+          <div class="step">
+            <span class="step-number">2</span>
+            <h3>Share</h3>
+            <p>Send your event link by message, email or social media.</p>
+          </div>
+          <div class="step">
+            <span class="step-number">3</span>
+            <h3>Manage</h3>
+            <p>Track registrations and check guests in on the day.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section section-dark">
+      <div class="container">
+        <h2>Loved by organizers</h2>
+
+        <div class="grid grid-3">
+          <blockquote>
+            <p>We moved our college fest registrations here and saved days of manual work.</p>
+            <cite>Simran K., Student Council</cite>
+          </blockquote>
+          <blockquote>
+            <p>The guest list and reminders alone made it worth it. Turnout went up.</p>
+            <cite>Arjun M., Community Organizer</cite>
+          </blockquote>
+          <blockquote>
+            <p>Clean, fast and easy to use. Even our first-time volunteers could manage it.</p>
+            <cite>Neha S., Workshop Host</cite>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section id="pricing" class="section">
+      <div class="container">
+        <h2>Simple pricing</h2>
+        <p class="section-intro">Start free. Upgrade when your events grow.</p>
+
+        <div class="grid grid-3">
+          <div class="plan">
+            <h3>Starter</h3>
+            <p class="price">&#8377;0<span>/month</span></p>
+            <ul>
+              <li>1 active event</li>
+              <li>Up to 100 guests</li>
+              <li>Email confirmations</li>
+            </ul>
+            <a class="button button-outline-dark" href="#contact">Choose Starter</a>
+          </div>
+
+          <div class="plan plan-featured">
+            <p class="badge">Most popular</p>
+            <h3>Pro</h3>
+            <p class="price">&#8377;999<span>/month</span></p>
+            <ul>
+              <li>Unlimited events</li>
+              <li>Up to 2,000 guests</li>
+              <li>Reminders and reports</li>
+              <li>Guest check-in</li>
+            </ul>
+            <a class="button" href="#contact">Choose Pro</a>
+          </div>
+
+          <div class="plan">
+            <h3>Team</h3>
+            <p class="price">&#8377;2,499<span>/month</span></p>
+            <ul>
+              <li>Everything in Pro</li>
+              <li>Multiple organizers</li>
+              <li>Priority support</li>
+            </ul>
+            <a class="button button-outline-dark" href="#contact">Choose Team</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="section section-tint">
+      <div class="container narrow">
+        <h2>Frequently asked questions</h2>
+
+        <details>
+          <summary>Is Eventify free to use?</summary>
+          <p>Yes. The Starter plan is free for one active event with up to 100 guests.</p>
+        </details>
+        <details>
+          <summary>Can guests register from their phone?</summary>
+          <p>Yes. Every event page is built to work on phones, tablets and computers.</p>
+        </details>
+        <details>
+          <summary>Can I manage paid and free events?</summary>
+          <p>Yes. You can set a ticket price for each event or keep it free.</p>
+        </details>
+        <details>
+          <summary>How do I contact support?</summary>
+          <p>Use the contact form below and we will reply within one working day.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section">
+      <div class="container narrow">
+        <h2>Get in touch</h2>
+        <p class="section-intro">Tell us about your event and we will help you set it up.</p>
+
+        <form>
+          <div class="form-row">
+            <div>
+              <label for="name">Name</label>
+              <input type="text" id="name" placeholder="Your name">
+            </div>
+            <div>
+              <label for="email">Email</label>
+              <input type="email" id="email" placeholder="you@example.com">
+            </div>
+          </div>
+
+          <label for="type">Event type</label>
+          <select id="type">
+            <option>Conference</option>
+            <option>Workshop</option>
+            <option>Concert</option>
+            <option>College fest</option>
+            <option>Other</option>
+          </select>
+
+          <label for="message">Message</label>
+          <textarea id="message" rows="5" placeholder="Tell us a little about your event"></textarea>
+
+          <button type="submit" class="button">Send message</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <a class="logo" href="#top">Eventify</a>
+        <p>Responsive event management, made simple.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <a href="#events">Events</a>
+        <a href="#features">Features</a>
+        <a href="#pricing">Pricing</a>
+      </div>
+      <div>
+        <h4>Help</h4>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+    <p class="copyright">&copy; 2026 Eventify. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
